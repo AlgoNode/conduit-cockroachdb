@@ -1,7 +1,7 @@
 version: '3.5'
 services:
   cockroach1:
-    image: cockroachdb/cockroach:latest
+    image: cockroachdb/cockroach:v24.3.36
     container_name: cockroach1
     hostname: roach1
     volumes:
